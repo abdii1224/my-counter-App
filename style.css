@@ -1,0 +1,32 @@
+body {
+    display: flex;
+    flex-direction: column; /* Stack them vertically */
+    align-items: center;    /* Center them horizontally */
+    justify-content: center; /* Center them vertically on the screen */
+    height: 100vh;          /* Make the body take up the full screen height */
+    margin: 0;
+}
+
+#count {
+    font-size: 3rem;        /* Make the number bigger */
+    margin-bottom: 20px;    /* Add some space between 0 and the button */
+}
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    /* Add this line below*/
+    background-color: aquamarine;
+}
+
+#increaseBtn {
+    background-color: crimson; /* This changes the button color */
+    color: rgb(231, 229, 234);              /* This changes the text color inside */
+    padding: 10px 20px;        /* Adds space around the text */
+    border: none;              /* Removes the default thin border */
+    border-radius: 8px;        /* Makes the corners rounded */
+    cursor: pointer;           /* Changes the mouse to a hand icon */
+}
